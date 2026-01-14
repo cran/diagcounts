@@ -1,0 +1,12 @@
+b18df7e77d230bf33bec2dbf881e9bbf *DESCRIPTION
+c46dda633c37cb275b6023c8a88530b0 *LICENSE
+62ed2a21b1b1a23842b50deb9aab25d9 *NAMESPACE
+e65bbd938e2557be45772f026b92bc5e *R/derive_counts.R
+330cdf6d75f831fe3dfad308e9d81876 *build/vignette.rds
+2c3a266db426c7bca8e7bdba6218de42 *inst/CITATION
+d2f4ed1960ac55640356ebc9b4d6f5a0 *inst/doc/diagcounts-intro.Rmd
+30e557932d0b0e434a3f254b2af4fbb4 *inst/doc/diagcounts-intro.html
+0569f8019e011f522dad1d45eeddc67c *man/derive_counts.Rd
+80ad1ba2265fdcc1c12043aed876a15d *tests/testthat.R
+c0061aa59ce7ab2f46619d9cd2671df5 *tests/testthat/test-derive_counts.R
+d2f4ed1960ac55640356ebc9b4d6f5a0 *vignettes/diagcounts-intro.Rmd
